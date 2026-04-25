@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saarthi EV – Business Proposition</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #0f0f0f;
+    font-family: 'DM Sans', sans-serif;
+    color: #e0e0e0;
+    padding: 40px 16px;
+  }
+
+  .wrapper {
+    max-width: 640px;
+    margin: 0 auto;
+    background: #141414;
+    border: 1px solid #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #080808;
+    padding: 40px 44px 36px;
+    border-bottom: 2px solid #00C896;
+    position: relative;
+  }
+  .header-eyebrow {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    color: #00C896;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .logo {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 36px;
+    color: #ffffff;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .logo span { color: #00C896; }
+  .tagline {
+    font-size: 13px;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 24px;
+  }
+  .bolt {
+    position: absolute;
+    top: 36px;
+    right: 44px;
+    font-size: 52px;
+    opacity: 0.15;
+  }
+
+  /* ── Body ── */
+  .body { padding: 40px 44px; }
+
+  .salutation {
+    font-size: 15px;
+    color: #aaa;
+    margin-bottom: 22px;
+    line-height: 1.6;
+  }
+
+  .intro {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #ccc;
+    margin-bottom: 28px;
+  }
+
+  /* ── Section heading ── */
+  .section-label {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #00C896;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  /* ── Highlight box ── */
+  .highlight-box {
+    background: #0a1a12;
+    border: 1px solid #00C896;
+    border-radius: 8px;
+    padding: 22px 24px;
+    margin-bottom: 28px;
+  }
+  .highlight-box p {
+    font-size: 14.5px;
+    line-height: 1.75;
+    color: #ccc;
+  }
+  .highlight-box strong { color: #00C896; }
+
+  /* ── Stat strip ── */
+  .stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+  .stat-card {
+    background: #111;
+    border: 1px solid #1e1e1e;
+    border-radius: 8px;
+    padding: 16px 18px;
+  }
+  .stat-val {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 26px;
+    color: #00C896;
+    line-height: 1.1;
+    margin-bottom: 4px;
+  }
+  .stat-label {
+    font-size: 11px;
+    color: #666;
+    line-height: 1.4;
+  }
+
+  /* ── Pillars ── */
+  .pillars { margin-bottom: 28px; }
+  .pillar {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 16px 0;
+    border-bottom: 1px solid #1e1e1e;
+  }
+  .pillar:last-child { border-bottom: none; }
+  .pillar-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    background: #0a1a12;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+  .pillar-content { flex: 1; }
+  .pillar-title {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+  .pillar-desc {
+    font-size: 12.5px;
+    color: #777;
+    line-height: 1.55;
+  }
+
+  /* ── Financial row ── */
+  .fin-table { width: 100%; border-collapse: collapse; margin-bottom: 28px; }
+  .fin-table thead tr { background: #0a1a12; }
+  .fin-table th {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #00C896;
+    text-transform: uppercase;
+    padding: 10px 12px;
+    text-align: left;
+  }
+  .fin-table th:first-child { border-radius: 6px 0 0 6px; }
+  .fin-table th:last-child  { border-radius: 0 6px 6px 0; }
+  .fin-table td {
+    padding: 10px 12px;
+    font-size: 12.5px;
+    border-bottom: 1px solid #1a1a1a;
+    color: #bbb;
+  }
+  .fin-table td:first-child { color: #ddd; }
+  .fin-table td.ev-val { color: #00C896; font-weight: 500; }
+  .fin-table tr:last-child td { border-bottom: none; }
+
+  /* ── CTA block ── */
+  .cta-block {
+    background: #080808;
+    border: 1px solid #1e1e1e;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 28px;
+    text-align: center;
+  }
+  .cta-block p {
+    font-size: 14px;
+    color: #999;
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+  .cta-btn {
+    display: inline-block;
+    background: #00C896;
+    color: #000;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    padding: 12px 32px;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+
+  /* ── Sign-off ── */
+  .signoff {
+    font-size: 14px;
+    color: #888;
+    line-height: 1.8;
+    margin-bottom: 8px;
+  }
+  .signoff strong { color: #ddd; display: block; margin-top: 8px; font-size: 15px; }
+  .signoff em { font-size: 12px; color: #555; }
+
+  /* ── Footer ── */
+  .footer {
+    background: #0a0a0a;
+    border-top: 1px solid #1a1a1a;
+    padding: 20px 44px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .footer-brand { font-size: 11px; color: #444; }
+  .footer-brand strong { color: #00C896; }
+  .footer-links { font-size: 11px; color: #444; }
+  .footer-links a { color: #555; text-decoration: none; }
+  .footer-links a:hover { color: #00C896; }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="bolt">⚡</div>
+    <div class="header-eyebrow">Business Proposition · April 2026</div>
+    <div class="logo">Saarthi <span>EV</span></div>
+    <div class="tagline">Driving India's Clean Mobility Revolution</div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <div class="salutation">
+      Dear [Recipient Name / Team],
+    </div>
+
+    <p class="intro">
+      I hope this message finds you well. I am writing to introduce <strong style="color:#fff">Saarthi EV Mobility Pvt. Ltd.</strong> — a new, purpose-built Electric Vehicle ridehailing and fleet management company we are building for India's metro and Tier-II cities.<br><br>
+      We believe we are at a once-in-a-decade inflection point for clean transport in India, and we would love to explore how we might partner with you.
+    </p>
+
+    <!-- WHO WE ARE -->
+    <div class="section-label">Who We Are</div>
+    <div class="highlight-box">
+      <p>
+        Saarthi EV is an <strong>EV-only ridehailing and fleet technology platform</strong> — not a transitioning petrol fleet, but a company architected from the ground up for electric vehicles. We combine <strong>app-powered clean rides</strong>, a <strong>full-stack operations dashboard</strong>, and <strong>India's most structured driver training program</strong> into a single, scalable platform.<br><br>
+        We are currently in the <strong>early market-building phase</strong> — deploying our first fleet, onboarding pilot city partners, and signing our initial corporate clients.
+      </p>
+    </div>
+
+    <!-- MARKET STATS -->
+    <div class="section-label">The Opportunity</div>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="stat-val">$185B</div>
+        <div class="stat-label">Global EV Ridehailing market by 2030</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">15–19%</div>
+        <div class="stat-label">India EV market CAGR 2025–2030</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">20L+</div>
+        <div class="stat-label">EV units sold annually in India (2024–25)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">400+</div>
+        <div class="stat-label">Tier-II cities with near-zero organised EV presence</div>
+      </div>
+    </div>
+
+    <!-- THREE PILLARS -->
+    <div class="section-label">What We Do</div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-icon">🚗</div>
+        <div class="pillar-content">
+          <div class="pillar-title">EV Ridehailing</div>
+          <div class="pillar-desc">App-powered, zero-emission rides with real-time tracking, transparent pricing, and a 5-star service standard — designed for both individual riders and corporate contracts.</div>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">📊</div>
+        <div class="pillar-content">
+          <div class="pillar-title">Fleet Management Technology</div>
+          <div class="pillar-desc">End-to-end telematics: live SoC & GPS tracking, automated charging schedules, predictive maintenance alerts, and driver performance scorecards — all in one dashboard.</div>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🎓</div>
+        <div class="pillar-content">
+          <div class="pillar-title">Driver Empowerment</div>
+          <div class="pillar-desc">India's first 7-day certified onboarding program covering EV technology, high-voltage safety drills, customer service, grooming, and a clear career progression track.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FINANCIAL SNAPSHOT -->
+    <div class="section-label">The EV Financial Case</div>
+    <table class="fin-table">
+      <thead>
+        <tr>
+          <th>Cost Metric</th>
+          <th>ICE / Petrol</th>
+          <th>Saarthi EV</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fuel / Charging per Month</td>
+          <td>₹18,000–22,000</td>
+          <td class="ev-val">₹3,500–5,500</td>
+        </tr>
+        <tr>
+          <td>Maintenance per Year</td>
+          <td>₹35,000–50,000</td>
+          <td class="ev-val">₹12,000–18,000</td>
+        </tr>
+        <tr>
+          <td>Driver Earnings per Month</td>
+          <td>₹25,000–35,000</td>
+          <td class="ev-val">₹32,000–48,000</td>
+        </tr>
+        <tr>
+          <td>Fleet of 100 EVs saves annually</td>
+          <td>—</td>
+          <td class="ev-val">₹3–6 Crore</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- CTA -->
+    <div class="cta-block">
+      <p>
+        We are actively seeking <strong style="color:#ddd">corporate fleet clients</strong>, <strong style="color:#ddd">fleet partners</strong>, <strong style="color:#ddd">strategic investors</strong>, and <strong style="color:#ddd">city co-operators</strong> for our pilot launch. I have attached our detailed Business Proposition Deck for your reference.<br><br>
+        I would welcome the opportunity for a brief call or meeting at your convenience to walk you through our model and explore synergies.
+      </p>
+      <a href="mailto:business@saarthiev.in" class="cta-btn">Schedule a Meeting →</a>
+    </div>
+
+    <!-- SIGN-OFF -->
+    <div class="signoff">
+      Warm regards,
+      <strong>[Your Name]</strong>
+      Founder &amp; CEO, Saarthi EV Mobility Pvt. Ltd.<br>
+      <em>📧 business@saarthiev.in &nbsp;|&nbsp; 🌐 www.saarthiev.in &nbsp;|&nbsp; 📞 +91-XXXXXXXXXX</em>
+    </div>
+
+  </div><!-- /body -->
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-brand"><strong>Saarthi EV</strong> Mobility Pvt. Ltd. &nbsp;·&nbsp; Confidential · 2026</div>
+    <div class="footer-links">
+      <a href="#">Website</a> &nbsp;·&nbsp;
+      <a href="#">LinkedIn</a> &nbsp;·&nbsp;
+      <a href="#">Unsubscribe</a>
+    </div>
+  </div>
+
+</div><!-- /wrapper -->
+</body>
+</html>
